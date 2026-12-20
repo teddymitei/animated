@@ -23,8 +23,9 @@ const About = () => {
               skills to deliver dynamic software and web applications.
             </p>
             <p className="mt-2 subtext">
-              IBM Full Stack Software Developer and Microsoft Cloud Support
-              Associate certified (12 courses each).
+              BSc Computer Science, Kabarak University. IBM Full Stack
+              Software Developer and Microsoft Cloud Support Associate
+              certified (12 courses each).
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
