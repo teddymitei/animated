@@ -19,8 +19,8 @@ const About = () => {
           <div className="z-10">
             <p className="headtext">Hi, I'm Teddy Mitei</p>
             <p className="subtext">
-              Over the last 3 years, I developed my frontend and backend dev
-              skills to deliver dynamic software and web applications.
+              I use my frontend and backend dev skills to deliver dynamic
+              software and web applications.
             </p>
             <p className="mt-2 subtext">
               BSc Computer Science, Kabarak University. IBM Full Stack
