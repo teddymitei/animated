@@ -8,7 +8,7 @@ export const myProjects = [
       "Empowers employees to handle minor technical issues independently using intelligent assistants.",
       "Increases overall workplace productivity by minimizing reliance on IT support for routine problems.",
     ],
-    href: "https://github.com/teddymitei/AI-CHATBOT",
+    href: "https://diy-it-support.vercel.app/",
     logo: "",
     image: "/assets/projects/accessories.png",
     tags: [
