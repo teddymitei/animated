@@ -22,6 +22,10 @@ const About = () => {
               Over the last 3 years, I developed my frontend and backend dev
               skills to deliver dynamic software and web applications.
             </p>
+            <p className="mt-2 subtext">
+              IBM Full Stack Software Developer and Microsoft Cloud Support
+              Associate certified (12 courses each).
+            </p>
           </div>
           <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
         </div>
