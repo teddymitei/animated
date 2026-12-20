@@ -1,5 +1,23 @@
 export const myProjects = [
   {
+    id: 0,
+    title: "Flame Safety Consultants",
+    description:
+      "Website for Flame Occupational Safety, Health and Environment Consultants, a Nakuru-based firm serving workplaces across Kenya. It presents their policy, audit and training services, client stories and contact details in a modern, animated design.",
+    subDescription: [
+      "Client website for an occupational safety, health and environment (OSHE) consultancy in Kenya.",
+      "Showcases services, sectors served, client stories and company values with smooth scroll animations.",
+    ],
+    href: "https://flame-redesign.vercel.app/",
+    logo: "",
+    image: "/assets/projects/flame.jpg",
+    tags: [
+      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
     id: 1,
     title: "DIY IT Support System",
     description:
