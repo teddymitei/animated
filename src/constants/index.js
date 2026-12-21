@@ -19,78 +19,6 @@ export const myProjects = [
   },
   {
     id: 1,
-    title: "Flame Safety Consultants",
-    description:
-      "Website for Flame Occupational Safety, Health and Environment Consultants, a Nakuru-based firm serving workplaces across Kenya. It presents their policy, audit and training services, client stories and contact details in a modern, animated design.",
-    subDescription: [
-      "Client website for an occupational safety, health and environment (OSHE) consultancy in Kenya.",
-      "Showcases services, sectors served, client stories and company values with smooth scroll animations.",
-    ],
-    href: "https://flame-redesign.vercel.app/",
-    logo: "",
-    image: "/assets/projects/flame.jpg",
-    tags: [
-      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 2,
-    title: "Soko Craft — E-commerce Store",
-    description:
-      "A fully working e-commerce store for handmade Kenyan goods with live search, filters, product pages, cart, wishlist, promo codes, county-based delivery, M-Pesa or cash on delivery checkout and order history — plus a spin-to-win discount wheel and playful animations.",
-    subDescription: [
-      "Complete shopping flow from browsing to order confirmation, with stock that updates as you buy.",
-      "Fly-to-cart, confetti, 3D tilt cards and a daily Bahati discount wheel.",
-    ],
-    href: "https://soko-craft.vercel.app/",
-    logo: "",
-    image: "/assets/projects/soko-craft.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 3,
-    title: "Makao Stays — Booking Platform",
-    description:
-      "A working accommodation booking platform rebuilt from my Staybnb design. Search by city, dates and guests, filter and sort stays, check live availability on a calendar, see a full price breakdown, reserve, chat with hosts, save a wishlist, manage trips and even list your own space.",
-    subDescription: [
-      "Real date-range picker with booked nights, price breakdown and booking confirmations.",
-      "Host page with an earnings estimator — new listings appear in search instantly.",
-    ],
-    href: "https://makao-stays.vercel.app/",
-    logo: "",
-    image: "/assets/projects/makao-stays.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 4,
-    title: "Safiri Trips — Tour Booking",
-    description:
-      "A working tour booking website rebuilt from my TripTok design. Search and filter tour packages, explore day-by-day itineraries, pick a departure date, travellers and room type, and book with a live 30% promo countdown — then manage bookings, e-tickets and saved tours.",
-    subDescription: [
-      "Departure dates with live seat counts, room upgrades and an automatic 30% promo.",
-      "Printable e-tickets, cancellation policy refunds, reviews carousel and gallery lightbox.",
-    ],
-    href: "https://safiri-trips.vercel.app/",
-    logo: "",
-    image: "/assets/projects/safiri-trips.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 5,
     title: "DIY IT Support System",
     description:
       "Incorporates AI models with the primary goal of reducing downtime by empowering employees with the capability of solving simple technical issues thereby increasing productivity in the workplace.",
@@ -122,6 +50,78 @@ export const myProjects = [
         name: "Python",
         path: "/assets/logos/tailwindcss.svg",
       },
+    ],
+  },
+  {
+    id: 2,
+    title: "Flame Safety Consultants",
+    description:
+      "Website for Flame Occupational Safety, Health and Environment Consultants, a Nakuru-based firm serving workplaces across Kenya. It presents their policy, audit and training services, client stories and contact details in a modern, animated design.",
+    subDescription: [
+      "Client website for an occupational safety, health and environment (OSHE) consultancy in Kenya.",
+      "Showcases services, sectors served, client stories and company values with smooth scroll animations.",
+    ],
+    href: "https://flame-redesign.vercel.app/",
+    logo: "",
+    image: "/assets/projects/flame.jpg",
+    tags: [
+      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 3,
+    title: "Soko Craft — E-commerce Store",
+    description:
+      "A fully working e-commerce store for handmade Kenyan goods with live search, filters, product pages, cart, wishlist, promo codes, county-based delivery, M-Pesa or cash on delivery checkout and order history — plus a spin-to-win discount wheel and playful animations.",
+    subDescription: [
+      "Complete shopping flow from browsing to order confirmation, with stock that updates as you buy.",
+      "Fly-to-cart, confetti, 3D tilt cards and a daily Bahati discount wheel.",
+    ],
+    href: "https://soko-craft.vercel.app/",
+    logo: "",
+    image: "/assets/projects/soko-craft.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 4,
+    title: "Makao Stays — Booking Platform",
+    description:
+      "A working accommodation booking platform rebuilt from my Staybnb design. Search by city, dates and guests, filter and sort stays, check live availability on a calendar, see a full price breakdown, reserve, chat with hosts, save a wishlist, manage trips and even list your own space.",
+    subDescription: [
+      "Real date-range picker with booked nights, price breakdown and booking confirmations.",
+      "Host page with an earnings estimator — new listings appear in search instantly.",
+    ],
+    href: "https://makao-stays.vercel.app/",
+    logo: "",
+    image: "/assets/projects/makao-stays.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 5,
+    title: "Safiri Trips — Tour Booking",
+    description:
+      "A working tour booking website rebuilt from my TripTok design. Search and filter tour packages, explore day-by-day itineraries, pick a departure date, travellers and room type, and book with a live 30% promo countdown — then manage bookings, e-tickets and saved tours.",
+    subDescription: [
+      "Departure dates with live seat counts, room upgrades and an automatic 30% promo.",
+      "Printable e-tickets, cancellation policy refunds, reviews carousel and gallery lightbox.",
+    ],
+    href: "https://safiri-trips.vercel.app/",
+    logo: "",
+    image: "/assets/projects/safiri-trips.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
     ],
   },
   {
