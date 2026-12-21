@@ -1,6 +1,24 @@
 export const myProjects = [
   {
     id: 0,
+    title: "Tuliza — Mental Health Chatbot",
+    description:
+      "A private mental health chatbot for Kenya, built from my seminar paper on a Mental Health Informatics System. It explains conditions in plain language, helps people support loved ones, and connects them to crisis lines and the nearest referral hospitals.",
+    subDescription: [
+      "Plain-language guides to depression, anxiety, bipolar disorder, psychosis, trauma, substance use and more, with myths vs facts.",
+      "Detects crisis language and surfaces Kenyan helplines instantly; finds the nearest help using on-device location only.",
+    ],
+    href: "https://tuliza-mind.vercel.app/",
+    logo: "",
+    image: "/assets/projects/tuliza.jpg",
+    tags: [
+      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 1,
     title: "Flame Safety Consultants",
     description:
       "Website for Flame Occupational Safety, Health and Environment Consultants, a Nakuru-based firm serving workplaces across Kenya. It presents their policy, audit and training services, client stories and contact details in a modern, animated design.",
@@ -18,7 +36,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 1,
+    id: 2,
     title: "DIY IT Support System",
     description:
       "Incorporates AI models with the primary goal of reducing downtime by empowering employees with the capability of solving simple technical issues thereby increasing productivity in the workplace.",
@@ -53,7 +71,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     title: "E-Commerce Web App",
     description:
       "An e-commerce website front-end design with engaging product displays and user-friendly navigation menus.",
@@ -88,7 +106,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     title: "Church Website",
     description:
       "A modern, interactive web application HTML JS AND CSS.",
@@ -125,7 +143,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -162,7 +180,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 5,
+    id: 6,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -199,7 +217,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 6,
+    id: 7,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
