@@ -365,6 +365,20 @@ export const mySocials = [
 
 export const experiences = [
   {
+    title: "Information Technology Specialist",
+    job: "Livewave Technology Services",
+    date: "June 2024 - Present",
+    contents: [
+      "Diagnosing and troubleshooting issues in CPUs, laptops and desktops",
+      "Resolving both hardware and software problems effectively",
+      "Replacing computer components such as displays and keyboards",
+      "Providing excellent customer service to clients",
+      "Selling laptops, desktops and other computer accessories",
+      "Ensuring optimal functionality and performance of repaired devices",
+      "CCTV installation and maintenance",
+    ],
+  },
+  {
     title: "IT&T Attachee",
     job: "Kenya Power and Lighting Company",
     date: "May 2023-August 2023",
