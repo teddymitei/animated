@@ -126,6 +126,42 @@ export const myProjects = [
   },
   {
     id: 6,
+    title: "Atlas Antiqua — Maps for Enthusiasts",
+    description:
+      "A cabinet of classic and modern maps for map enthusiasts: 31 public-domain maps from Ptolemy to NASA's Blue Marble, with a deep-zoom viewer, a live modern map explorer, a projection lab, a timeline, a quiz and a personal atlas with notes.",
+    subDescription: [
+      "Deep-zoom viewer for high-resolution scans, with notes and a personal atlas.",
+      "Live projection lab and a modern map explorer built with D3 and Leaflet.",
+    ],
+    href: "https://atlas-antiqua.vercel.app/",
+    logo: "",
+    image: "/assets/projects/atlas-antiqua.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 7,
+    title: "ORBITER — Space Shuttle Explorer",
+    description:
+      "An interactive Space Shuttle enthusiast site: fly a launch simulator with real ascent timings, explore a clickable blueprint of the stack, watch the heat shield glow on reentry, try to land the orbiter, and dive into the fleet, history, missions and a quiz.",
+    subDescription: [
+      "Canvas launch simulator with real event timings, telemetry and staging.",
+      "Reentry heat explorer and a physics-based landing challenge.",
+    ],
+    href: "https://orbiter-sts.vercel.app/",
+    logo: "",
+    image: "/assets/projects/orbiter-sts.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 8,
     title: "E-Commerce Web App",
     description:
       "An e-commerce website front-end design with engaging product displays and user-friendly navigation menus.",
@@ -160,7 +196,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 7,
+    id: 9,
     title: "Church Website",
     description:
       "A modern, interactive web application HTML JS AND CSS.",
@@ -197,7 +233,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 8,
+    id: 10,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -234,7 +270,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 9,
+    id: 11,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -271,7 +307,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 10,
+    id: 12,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
