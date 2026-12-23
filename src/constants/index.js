@@ -72,16 +72,16 @@ export const myProjects = [
   },
   {
     id: 3,
-    title: "Soko Craft — E-commerce Store",
+    title: "Silicone Tundra — Computer Shop",
     description:
-      "A fully working e-commerce store for handmade Kenyan goods with live search, filters, product pages, cart, wishlist, promo codes, county-based delivery, M-Pesa or cash on delivery checkout and order history — plus a spin-to-win discount wheel and playful animations.",
+      "A computer shop store for laptops, desktops, monitors, accessories and upgrades, with a bold espresso-and-caramel carousel, live search and filters, cart and wishlist, promo codes, M-Pesa or card checkout, order history, an online repair booking desk with tickets, and a help chat.",
     subDescription: [
-      "Complete shopping flow from browsing to order confirmation, with stock that updates as you buy.",
-      "Fly-to-cart, confetti, 3D tilt cards and a daily Bahati discount wheel.",
+      "Laptops, desktops, monitors and upgrades from browsing to order confirmation.",
+      "Repair booking with tickets, a spin-to-win wheel and a help chat.",
     ],
-    href: "https://soko-craft.vercel.app/",
+    href: "https://silicone-tundra.vercel.app/",
     logo: "",
-    image: "/assets/projects/soko-craft.jpg",
+    image: "/assets/projects/silicone-tundra.jpg",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
