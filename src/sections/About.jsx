@@ -25,7 +25,7 @@ const About = () => {
             <p className="mt-2 subtext">
               BSc Computer Science, Kabarak University. IBM Full Stack
               Software Developer and Microsoft Cloud Support Associate
-              certified (12 courses each).
+              certified.
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
