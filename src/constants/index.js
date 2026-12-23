@@ -61,7 +61,7 @@ export const myProjects = [
       "Client website for an occupational safety, health and environment (OSHE) consultancy in Kenya.",
       "Showcases services, sectors served, client stories and company values with smooth scroll animations.",
     ],
-    href: "https://flame-redesign.vercel.app/",
+    href: "https://flame-portal.vercel.app/",
     logo: "",
     image: "/assets/projects/flame.jpg",
     tags: [
