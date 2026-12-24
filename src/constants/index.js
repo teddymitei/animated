@@ -1,6 +1,6 @@
 export const myProjects = [
   {
-    id: 0,
+    id: 1,
     title: "Tuliza — Mental Health Chatbot",
     description:
       "A private mental health chatbot for Kenya, built from my seminar paper on a Mental Health Informatics System. It explains conditions in plain language, helps people support loved ones, and connects them to crisis lines and the nearest referral hospitals.",
@@ -18,7 +18,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 1,
+    id: 2,
     title: "DIY IT Support System",
     description:
       "Incorporates AI models with the primary goal of reducing downtime by empowering employees with the capability of solving simple technical issues thereby increasing productivity in the workplace.",
@@ -53,7 +53,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     title: "Flame Safety Consultants",
     description:
       "Website for Flame Occupational Safety, Health and Environment Consultants, a Nakuru-based firm serving workplaces across Kenya. It presents their policy, audit and training services, client stories and contact details in a modern, animated design.",
@@ -71,7 +71,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     title: "Silicone Tundra — Computer Shop",
     description:
       "A computer shop store for laptops, desktops, monitors, accessories and upgrades, with a monochrome design and real product photos, live search and filters, cart and wishlist, promo codes, M-Pesa or card checkout, order history, an online repair booking desk with tickets, and a help chat.",
@@ -89,79 +89,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 4,
-    title: "Makao Stays — Booking Platform",
-    description:
-      "A working accommodation booking platform rebuilt from my Staybnb design. Search by city, dates and guests, filter and sort stays, check live availability on a calendar, see a full price breakdown, reserve, chat with hosts, save a wishlist, manage trips and even list your own space.",
-    subDescription: [
-      "Real date-range picker with booked nights, price breakdown and booking confirmations.",
-      "Host page with an earnings estimator — new listings appear in search instantly.",
-    ],
-    href: "https://makao-stays.vercel.app/",
-    logo: "",
-    image: "/assets/projects/makao-stays.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
     id: 5,
-    title: "Safiri Trips — Tour Booking",
-    description:
-      "A working tour booking website rebuilt from my TripTok design. Search and filter tour packages, explore day-by-day itineraries, pick a departure date, travellers and room type, and book with a live 30% promo countdown — then manage bookings, e-tickets and saved tours.",
-    subDescription: [
-      "Departure dates with live seat counts, room upgrades and an automatic 30% promo.",
-      "Printable e-tickets, cancellation policy refunds, reviews carousel and gallery lightbox.",
-    ],
-    href: "https://safiri-trips.vercel.app/",
-    logo: "",
-    image: "/assets/projects/safiri-trips.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 6,
-    title: "Atlas Antiqua — Maps for Enthusiasts",
-    description:
-      "A cabinet of classic and modern maps for map enthusiasts: 31 public-domain maps from Ptolemy to NASA's Blue Marble, with a deep-zoom viewer, a live modern map explorer, a projection lab, a timeline, a quiz and a personal atlas with notes.",
-    subDescription: [
-      "Deep-zoom viewer for high-resolution scans, with notes and a personal atlas.",
-      "Live projection lab and a modern map explorer built with D3 and Leaflet.",
-    ],
-    href: "https://atlas-antiqua.vercel.app/",
-    logo: "",
-    image: "/assets/projects/atlas-antiqua.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 7,
-    title: "ORBITER — Space Shuttle Explorer",
-    description:
-      "An interactive Space Shuttle enthusiast site: fly a launch simulator with real ascent timings, explore a clickable blueprint of the stack, watch the heat shield glow on reentry, try to land the orbiter, and dive into the fleet, history, missions and a quiz.",
-    subDescription: [
-      "Canvas launch simulator with real event timings, telemetry and staging.",
-      "Reentry heat explorer and a physics-based landing challenge.",
-    ],
-    href: "https://orbiter-sts.vercel.app/",
-    logo: "",
-    image: "/assets/projects/orbiter-sts.jpg",
-    tags: [
-      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
-      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
-      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
-    ],
-  },
-  {
-    id: 8,
     title: "Three Abreast — Cars of The Grand Tour",
     description:
       "A fan guide to 100 cars from The Grand Tour. A hybrid hypercar sketches itself and comes apart as you scroll, line drawings turn into photos film by film, a globe shows where each one was shot, and a searchable garage sorts every car by series, driver or date.",
@@ -179,7 +107,79 @@ export const myProjects = [
     ],
   },
   {
+    id: 6,
+    title: "Makao Stays — Booking Platform",
+    description:
+      "A working accommodation booking platform rebuilt from my Staybnb design. Search by city, dates and guests, filter and sort stays, check live availability on a calendar, see a full price breakdown, reserve, chat with hosts, save a wishlist, manage trips and even list your own space.",
+    subDescription: [
+      "Real date-range picker with booked nights, price breakdown and booking confirmations.",
+      "Host page with an earnings estimator — new listings appear in search instantly.",
+    ],
+    href: "https://makao-stays.vercel.app/",
+    logo: "",
+    image: "/assets/projects/makao-stays.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 7,
+    title: "Safiri Trips — Tour Booking",
+    description:
+      "A working tour booking website rebuilt from my TripTok design. Search and filter tour packages, explore day-by-day itineraries, pick a departure date, travellers and room type, and book with a live 30% promo countdown — then manage bookings, e-tickets and saved tours.",
+    subDescription: [
+      "Departure dates with live seat counts, room upgrades and an automatic 30% promo.",
+      "Printable e-tickets, cancellation policy refunds, reviews carousel and gallery lightbox.",
+    ],
+    href: "https://safiri-trips.vercel.app/",
+    logo: "",
+    image: "/assets/projects/safiri-trips.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 8,
+    title: "Atlas Antiqua — Maps for Enthusiasts",
+    description:
+      "A cabinet of classic and modern maps for map enthusiasts: 31 public-domain maps from Ptolemy to NASA's Blue Marble, with a deep-zoom viewer, a live modern map explorer, a projection lab, a timeline, a quiz and a personal atlas with notes.",
+    subDescription: [
+      "Deep-zoom viewer for high-resolution scans, with notes and a personal atlas.",
+      "Live projection lab and a modern map explorer built with D3 and Leaflet.",
+    ],
+    href: "https://atlas-antiqua.vercel.app/",
+    logo: "",
+    image: "/assets/projects/atlas-antiqua.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
     id: 9,
+    title: "ORBITER — Space Shuttle Explorer",
+    description:
+      "An interactive Space Shuttle enthusiast site: fly a launch simulator with real ascent timings, explore a clickable blueprint of the stack, watch the heat shield glow on reentry, try to land the orbiter, and dive into the fleet, history, missions and a quiz.",
+    subDescription: [
+      "Canvas launch simulator with real event timings, telemetry and staging.",
+      "Reentry heat explorer and a physics-based landing challenge.",
+    ],
+    href: "https://orbiter-sts.vercel.app/",
+    logo: "",
+    image: "/assets/projects/orbiter-sts.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 10,
     title: "E-Commerce Web App",
     description:
       "An e-commerce website front-end design with engaging product displays and user-friendly navigation menus.",
@@ -214,7 +214,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 10,
+    id: 11,
     title: "Church Website",
     description:
       "A modern, interactive web application HTML JS AND CSS.",
@@ -251,7 +251,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 11,
+    id: 12,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -288,7 +288,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 12,
+    id: 13,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -325,7 +325,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 13,
+    id: 14,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
