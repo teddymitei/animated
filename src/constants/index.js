@@ -162,6 +162,24 @@ export const myProjects = [
   },
   {
     id: 8,
+    title: "Three Abreast — Cars of The Grand Tour",
+    description:
+      "A fan guide to 100 cars from The Grand Tour. A hybrid hypercar sketches itself and comes apart as you scroll, line drawings turn into photos film by film, a globe shows where each one was shot, and a searchable garage sorts every car by series, driver or date.",
+    subDescription: [
+      "Original 3D car modelled in code and drawn with custom pen-stroke shaders in Three.js.",
+      "Searchable garage of 100 cars with series, driver and date sorting, plus a D3 globe.",
+    ],
+    href: "https://three-abreast.vercel.app/",
+    logo: "",
+    image: "/assets/projects/three-abreast.jpg",
+    tags: [
+      { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 9,
     title: "E-Commerce Web App",
     description:
       "An e-commerce website front-end design with engaging product displays and user-friendly navigation menus.",
@@ -196,7 +214,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 9,
+    id: 10,
     title: "Church Website",
     description:
       "A modern, interactive web application HTML JS AND CSS.",
@@ -233,7 +251,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 10,
+    id: 11,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -270,7 +288,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 11,
+    id: 12,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -307,7 +325,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 12,
+    id: 13,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
