@@ -215,43 +215,6 @@ export const myProjects = [
   },
   {
     id: 11,
-    title: "Church Website",
-    description:
-      "A modern, interactive web application HTML JS AND CSS.",
-    subDescription: [
-      "Developed a fully interactive Single Page Application (SPA) ",
-      "Implemented API interactions using .NET Core for a robust backend.",
-      "Designed responsive UI components with Tailwind CSS for an enhanced UX.",
-      "Integrated SQLite for efficient client-side database storage.",
-    ],
-    href: "https://church2000.vercel.app/",
-    logo: "",
-    image: "/assets/projects/blazor-app.png",
-    tags: [
-      {
-        id: 1,
-        name: "Blazor",
-        path: "/assets/logos/blazor.svg",
-      },
-      {
-        id: 2,
-        name: ".NET Core",
-        path: "/assets/logos/dotnetcore.svg",
-      },
-      {
-        id: 3,
-        name: "SQLite",
-        path: "/assets/logos/sqlite.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
-      },
-    ],
-  },
-  {
-    id: 12,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -288,7 +251,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 13,
+    id: 12,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -325,7 +288,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 14,
+    id: 13,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
