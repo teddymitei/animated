@@ -215,6 +215,42 @@ export const myProjects = [
   },
   {
     id: 11,
+    title: "Flame Safety — Second Design",
+    description:
+      "Another design for Flame Occupational Safety, Health and Environment Consultants, in a modern consulting-firm style with large type, full-screen photos and a green accent.",
+    subDescription: [
+      "Hero slides for policy, audits and training, with stacked service cards.",
+      "Client stories slider, client logos and a full list of organisations served.",
+    ],
+    href: "https://flame-redesign.vercel.app/",
+    logo: "",
+    image: "/assets/projects/flame-redesign.jpg",
+    tags: [
+      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 12,
+    title: "Flame Safety — Animated Design",
+    description:
+      "An animated design for Flame Occupational Safety, Health and Environment Consultants, with a moving green backdrop and a photo carousel of their work.",
+    subDescription: [
+      "Animated hero with drifting particles and changing headline words.",
+      "Photo carousel covering training, audits, policy and the team.",
+    ],
+    href: "https://flame-animated.vercel.app/",
+    logo: "",
+    image: "/assets/projects/flame-animated.jpg",
+    tags: [
+      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 13,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -251,7 +287,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 12,
+    id: 14,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -288,7 +324,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 13,
+    id: 15,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
