@@ -10,7 +10,7 @@ export const myProjects = [
     ],
     href: "https://tuliza-mind.vercel.app/",
     logo: "",
-    image: "/assets/projects/tuliza.jpg",
+    image: "/assets/projects/tuliza.webp",
     tags: [
       { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
@@ -28,7 +28,7 @@ export const myProjects = [
     ],
     href: "https://diy-it-support.vercel.app/",
     logo: "",
-    image: "/assets/projects/accessories.webp",
+    image: "/assets/projects/diy-it-support.webp",
     tags: [
       {
         id: 1,
@@ -63,7 +63,7 @@ export const myProjects = [
     ],
     href: "https://flame-portal.vercel.app/",
     logo: "",
-    image: "/assets/projects/flame.jpg",
+    image: "/assets/projects/flame.webp",
     tags: [
       { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
@@ -81,7 +81,7 @@ export const myProjects = [
     ],
     href: "https://silicone-tundra.vercel.app/",
     logo: "",
-    image: "/assets/projects/silicone-tundra.jpg",
+    image: "/assets/projects/silicone-tundra.webp",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
@@ -99,7 +99,7 @@ export const myProjects = [
     ],
     href: "https://three-abreast.vercel.app/",
     logo: "",
-    image: "/assets/projects/three-abreast.jpg",
+    image: "/assets/projects/three-abreast.webp",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
@@ -117,7 +117,7 @@ export const myProjects = [
     ],
     href: "https://makao-stays.vercel.app/",
     logo: "",
-    image: "/assets/projects/makao-stays.jpg",
+    image: "/assets/projects/makao-stays.webp",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
@@ -135,7 +135,7 @@ export const myProjects = [
     ],
     href: "https://safiri-trips.vercel.app/",
     logo: "",
-    image: "/assets/projects/safiri-trips.jpg",
+    image: "/assets/projects/safiri-trips.webp",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
@@ -153,7 +153,7 @@ export const myProjects = [
     ],
     href: "https://atlas-antiqua.vercel.app/",
     logo: "",
-    image: "/assets/projects/atlas-antiqua.jpg",
+    image: "/assets/projects/atlas-antiqua.webp",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
@@ -171,7 +171,7 @@ export const myProjects = [
     ],
     href: "https://orbiter-sts.vercel.app/",
     logo: "",
-    image: "/assets/projects/orbiter-sts.jpg",
+    image: "/assets/projects/orbiter-sts.webp",
     tags: [
       { id: 1, name: "HTML", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS", path: "/assets/logos/css3.svg" },
@@ -189,7 +189,7 @@ export const myProjects = [
     ],
     href: "https://redstore2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/auth-system.webp",
+    image: "/assets/projects/redstore.webp",
     tags: [
       {
         id: 1,
@@ -224,7 +224,7 @@ export const myProjects = [
     ],
     href: "https://flame-redesign.vercel.app/",
     logo: "",
-    image: "/assets/projects/flame-redesign.jpg",
+    image: "/assets/projects/flame-redesign.webp",
     tags: [
       { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
@@ -242,7 +242,7 @@ export const myProjects = [
     ],
     href: "https://flame-animated.vercel.app/",
     logo: "",
-    image: "/assets/projects/flame-animated.jpg",
+    image: "/assets/projects/flame-animated.webp",
     tags: [
       { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
       { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
@@ -262,7 +262,7 @@ export const myProjects = [
     ],
     href: "https://triptok2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/game-engine.webp",
+    image: "/assets/projects/triptok.webp",
     tags: [
       {
         id: 1,
@@ -299,7 +299,7 @@ export const myProjects = [
     ],
     href: "https://edufold2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/wordpress-theme.webp",
+    image: "/assets/projects/edufold.webp",
     tags: [
       {
         id: 1,
@@ -336,7 +336,7 @@ export const myProjects = [
     ],
     href: "https://staybnb2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/elearning.webp",
+    image: "/assets/projects/staybnb.webp",
     tags: [
       {
         id: 1,
@@ -420,54 +420,4 @@ export const experiences = [
 
 
   
-];
-export const reviews = [
-  {
-    name: "Jack",
-    username: "@jack",
-    body: "I've never seen anything like this before. It's amazing. I love it.",
-    img: "https://robohash.org/jack",
-  },
-  {
-    name: "Jill",
-    username: "@jill",
-    body: "I don't know what to say. I'm speechless. This is amazing.",
-    img: "https://robohash.org/jill",
-  },
-  {
-    name: "John",
-    username: "@john",
-    body: "I'm at a loss for words. This is amazing. I love it.",
-    img: "https://robohash.org/john",
-  },
-  {
-    name: "Alice",
-    username: "@alice",
-    body: "This is hands down the best thing I've experienced. Highly recommend!",
-    img: "https://robohash.org/alice",
-  },
-  {
-    name: "Bob",
-    username: "@bob",
-    body: "Incredible work! The attention to detail is phenomenal.",
-    img: "https://robohash.org/bob",
-  },
-  {
-    name: "Charlie",
-    username: "@charlie",
-    body: "This exceeded all my expectations. Absolutely stunning!",
-    img: "https://robohash.org/charlie",
-  },
-  {
-    name: "Dave",
-    username: "@dave",
-    body: "Simply breathtaking. The best decision I've made in a while.",
-    img: "https://robohash.org/dave",
-  },
-  {
-    name: "Eve",
-    username: "@eve",
-    body: "So glad I found this. It has changed the game for me.",
-    img: "https://robohash.org/eve",
-  },
 ];
