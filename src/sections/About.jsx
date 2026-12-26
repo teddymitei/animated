@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import Card from "../components/Card";
 import { Globe } from "../components/globe";
+import { hasWebGL } from "../lib/hasWebGL";
 import CopyEmailButton from "../components/CopyEmailButton";
 import { Frameworks } from "../components/Frameworks";
 
@@ -92,7 +93,7 @@ const About = () => {
             </p>
           </div>
           <figure className="absolute left-[30%] top-[10%]">
-            <Globe />
+            {hasWebGL && <Globe />}
           </figure>
         </div>
         {/* Grid 4 */}

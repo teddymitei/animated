@@ -2,6 +2,7 @@ import { lazy, Suspense } from "react";
 import HeroText from "../components/HeroText";
 import ParallaxBackground from "../components/parallaxBackground";
 import { useOnScreen } from "../lib/useOnScreen";
+import { hasWebGL } from "../lib/hasWebGL";
 
 // The 3D code loads on its own, so the text and mountains appear without waiting for it.
 const HeroScene = lazy(() => import("../components/HeroScene"));
@@ -17,7 +18,7 @@ const Hero = () => {
         style={{ width: "100vw", height: "100vh" }}
       >
         <Suspense fallback={null}>
-          <HeroScene active={visible} />
+          {hasWebGL && <HeroScene active={visible} />}
         </Suspense>
       </figure>
     </section>
