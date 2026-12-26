@@ -1,4 +1,5 @@
 import { twMerge } from "tailwind-merge";
+import { useOnScreen } from "../lib/useOnScreen";
 export default function Marquee({
   className,
   reverse = false,
@@ -8,9 +9,12 @@ export default function Marquee({
   repeat = 4,
   ...props
 }) {
+  const [ref, visible] = useOnScreen();
   return (
     <div
       {...props}
+      ref={ref}
+      data-resting={!visible}
       className={twMerge(
         `group flex overflow-hidden p-2 [--duration:40s] [--gap:1rem] [gap:var(--gap)] ${
           vertical ? "flex-col" : "flex-row"

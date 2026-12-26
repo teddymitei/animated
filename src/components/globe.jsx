@@ -5,6 +5,7 @@ import { useMotionValue, useSpring } from "motion/react";
 import { useEffect, useRef } from "react";
 
 import { twMerge } from "tailwind-merge";
+import { useOnScreen } from "../lib/useOnScreen";
 
 const MOVEMENT_DAMPING = 1400;
 
@@ -37,8 +38,9 @@ const GLOBE_CONFIG = {
 };
 
 export function Globe({ className, config = GLOBE_CONFIG }) {
-  let phi = 0;
-  let width = 0;
+  const phi = useRef(0);
+  const globeRef = useRef(null);
+  const [boxRef, visible] = useOnScreen();
   const canvasRef = useRef(null);
   const pointerInteracting = useRef(null);
   const pointerInteractionMovement = useRef(0);
@@ -66,6 +68,10 @@ export function Globe({ className, config = GLOBE_CONFIG }) {
   };
 
   useEffect(() => {
+    let width = 0;
+    let last = performance.now();
+    // Sharp enough for the screen it is on, without drawing four times the pixels.
+    const ratio = Math.min(2, Math.max(1.5, window.devicePixelRatio));
     const onResize = () => {
       if (canvasRef.current) {
         width = canvasRef.current.offsetWidth;
@@ -77,25 +83,37 @@ export function Globe({ className, config = GLOBE_CONFIG }) {
 
     const globe = createGlobe(canvasRef.current, {
       ...config,
-      width: width * 2,
-      height: width * 2,
+      devicePixelRatio: ratio,
+      width: width * ratio,
+      height: width * ratio,
       onRender: (state) => {
-        if (!pointerInteracting.current) phi += 0.005;
-        state.phi = phi + rs.get();
-        state.width = width * 2;
-        state.height = width * 2;
+        // Turn by time, not by frame, so the speed is the same on every screen.
+        const now = performance.now();
+        if (!pointerInteracting.current) phi.current += Math.min(now - last, 50) * 0.0003;
+        last = now;
+        state.phi = phi.current + rs.get();
+        state.width = width * ratio;
+        state.height = width * ratio;
       },
     });
 
-    setTimeout(() => (canvasRef.current.style.opacity = "1"), 0);
+    globeRef.current = globe;
+    const canvas = canvasRef.current;
+    setTimeout(() => (canvas.style.opacity = "1"), 0);
     return () => {
+      globeRef.current = null;
       globe.destroy();
       window.removeEventListener("resize", onResize);
     };
   }, [rs, config]);
 
+  useEffect(() => {
+    globeRef.current?.toggle(visible);
+  }, [visible]);
+
   return (
     <div
+      ref={boxRef}
       className={twMerge(
         "mx-auto aspect-[1/1] w-full max-w-[600px]",
         className

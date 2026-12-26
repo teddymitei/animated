@@ -47,11 +47,15 @@
     }
   }
 }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
 body {
   background: #030412;
   font-family: "Funnel Display", sans-serif;
   color: white;
-  scroll-behavior: smooth;
   overflow-x: hidden;
 }
 
@@ -135,4 +139,52 @@ body {
 
 .field-input-focus {
   @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/20;
+}
+
+/* Hero mountains and planets, moved by the browser itself as the page scrolls */
+.parallax-far,
+.parallax-planets,
+.parallax-middle {
+  will-change: transform;
+}
+@supports (animation-timeline: scroll(root)) {
+  .parallax-far,
+  .parallax-planets,
+  .parallax-middle {
+    animation: parallax-far 1ms linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0% 50%;
+  }
+  .parallax-planets {
+    animation-name: parallax-planets;
+  }
+  .parallax-middle {
+    animation-name: parallax-middle;
+  }
+}
+@keyframes parallax-far {
+  to {
+    transform: translateY(70%);
+  }
+}
+@keyframes parallax-planets {
+  to {
+    transform: translateX(-20%);
+  }
+}
+@keyframes parallax-middle {
+  to {
+    transform: translateY(30%);
+  }
+}
+
+/* Nothing moves while it is off screen */
+[data-resting="true"] * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

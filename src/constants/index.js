@@ -28,7 +28,7 @@ export const myProjects = [
     ],
     href: "https://diy-it-support.vercel.app/",
     logo: "",
-    image: "/assets/projects/accessories.png",
+    image: "/assets/projects/accessories.webp",
     tags: [
       {
         id: 1,
@@ -189,7 +189,7 @@ export const myProjects = [
     ],
     href: "https://redstore2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/auth-system.png",
+    image: "/assets/projects/auth-system.webp",
     tags: [
       {
         id: 1,
@@ -262,7 +262,7 @@ export const myProjects = [
     ],
     href: "https://triptok2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/game-engine.png",
+    image: "/assets/projects/game-engine.webp",
     tags: [
       {
         id: 1,
@@ -299,7 +299,7 @@ export const myProjects = [
     ],
     href: "https://edufold2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/wordpress-theme.png",
+    image: "/assets/projects/wordpress-theme.webp",
     tags: [
       {
         id: 1,
@@ -336,7 +336,7 @@ export const myProjects = [
     ],
     href: "https://staybnb2000.vercel.app/",
     logo: "",
-    image: "/assets/projects/elearning.png",
+    image: "/assets/projects/elearning.webp",
     tags: [
       {
         id: 1,

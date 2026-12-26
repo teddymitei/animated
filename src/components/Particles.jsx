@@ -1,26 +1,6 @@
 import { twMerge } from "tailwind-merge";
-import React, { useEffect, useRef, useState } from "react";
-
-function MousePosition() {
-  const [mousePosition, setMousePosition] = useState({
-    x: 0,
-    y: 0,
-  });
-
-  useEffect(() => {
-    const handleMouseMove = (event) => {
-      setMousePosition({ x: event.clientX, y: event.clientY });
-    };
-
-    window.addEventListener("mousemove", handleMouseMove);
-
-    return () => {
-      window.removeEventListener("mousemove", handleMouseMove);
-    };
-  }, []);
-
-  return mousePosition;
-}
+import React, { useEffect, useRef } from "react";
+import { useOnScreen } from "../lib/useOnScreen";
 
 function hexToRgb(hex) {
   hex = hex.replace("#", "");
@@ -52,13 +32,12 @@ export const Particles = ({
   ...props
 }) => {
   const canvasRef = useRef(null);
-  const canvasContainerRef = useRef(null);
+  const [canvasContainerRef, visible] = useOnScreen();
   const context = useRef(null);
   const circles = useRef([]);
-  const mousePosition = MousePosition();
   const mouse = useRef({ x: 0, y: 0 });
   const canvasSize = useRef({ w: 0, h: 0 });
-  const dpr = typeof window !== "undefined" ? window.devicePixelRatio : 1;
+  const dpr = Math.min(window.devicePixelRatio, 2);
   const rafID = useRef(null);
   const resizeTimeout = useRef(null);
 
@@ -67,7 +46,6 @@ export const Particles = ({
       context.current = canvasRef.current.getContext("2d");
     }
     initCanvas();
-    animate();
 
     const handleResize = () => {
       if (resizeTimeout.current) {
@@ -81,9 +59,6 @@ export const Particles = ({
     window.addEventListener("resize", handleResize);
 
     return () => {
-      if (rafID.current != null) {
-        window.cancelAnimationFrame(rafID.current);
-      }
       if (resizeTimeout.current) {
         clearTimeout(resizeTimeout.current);
       }
@@ -91,9 +66,16 @@ export const Particles = ({
     };
   }, [color]);
 
+  // The stars only move, and only follow the mouse, while they can be seen.
   useEffect(() => {
-    onMouseMove();
-  }, [mousePosition.x, mousePosition.y]);
+    if (!visible) return;
+    animate();
+    window.addEventListener("mousemove", onMouseMove, { passive: true });
+    return () => {
+      window.cancelAnimationFrame(rafID.current);
+      window.removeEventListener("mousemove", onMouseMove);
+    };
+  }, [visible]);
 
   useEffect(() => {
     initCanvas();
@@ -104,12 +86,12 @@ export const Particles = ({
     drawParticles();
   };
 
-  const onMouseMove = () => {
+  const onMouseMove = (event) => {
     if (canvasRef.current) {
       const rect = canvasRef.current.getBoundingClientRect();
       const { w, h } = canvasSize.current;
-      const x = mousePosition.x - rect.left - w / 2;
-      const y = mousePosition.y - rect.top - h / 2;
+      const x = event.clientX - rect.left - w / 2;
+      const y = event.clientY - rect.top - h / 2;
       const inside = x < w / 2 && x > -w / 2 && y < h / 2 && y > -h / 2;
       if (inside) {
         mouse.current.x = x;
