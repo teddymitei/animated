@@ -54,6 +54,24 @@ export const myProjects = [
   },
   {
     id: 3,
+    title: "Grace Abounds — Church Projection",
+    description:
+      "Free church projection software for Windows. It puts songs, Bible verses, sermons, pictures and moving messages on the big screen, and it works without the internet.",
+    subDescription: [
+      "Words grow to fill the screen, and their colour changes to suit the picture behind them.",
+      "Sermon slides are made from a short form, and hymnals and Bibles come with the app.",
+    ],
+    href: "https://grace-abounds.vercel.app/",
+    logo: "",
+    image: "/assets/projects/grace-abounds.webp",
+    tags: [
+      { id: 1, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 2, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 4,
     title: "Flame Safety Consultants",
     description:
       "Website for Flame Occupational Safety, Health and Environment Consultants, a Nakuru-based firm serving workplaces across Kenya. It presents their policy, audit and training services, client stories and contact details in a modern, animated design.",
@@ -71,7 +89,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     title: "Silicone Tundra — Computer Shop",
     description:
       "A computer shop store for laptops, desktops, monitors, accessories and upgrades, with a monochrome design and real product photos, live search and filters, cart and wishlist, promo codes, M-Pesa or card checkout, order history, an online repair booking desk with tickets, and a help chat.",
@@ -89,7 +107,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 5,
+    id: 6,
     title: "Three Abreast — Cars of The Grand Tour",
     description:
       "A fan guide to 100 cars from The Grand Tour. A hybrid hypercar sketches itself and comes apart as you scroll, line drawings turn into photos film by film, a globe shows where each one was shot, and a searchable garage sorts every car by series, driver or date.",
@@ -107,7 +125,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 6,
+    id: 7,
     title: "Makao Stays — Booking Platform",
     description:
       "A working accommodation booking platform rebuilt from my Staybnb design. Search by city, dates and guests, filter and sort stays, check live availability on a calendar, see a full price breakdown, reserve, chat with hosts, save a wishlist, manage trips and even list your own space.",
@@ -125,7 +143,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 7,
+    id: 8,
     title: "Safiri Trips — Tour Booking",
     description:
       "A working tour booking website rebuilt from my TripTok design. Search and filter tour packages, explore day-by-day itineraries, pick a departure date, travellers and room type, and book with a live 30% promo countdown — then manage bookings, e-tickets and saved tours.",
@@ -143,7 +161,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 8,
+    id: 9,
     title: "Atlas Antiqua — Maps for Enthusiasts",
     description:
       "A cabinet of classic and modern maps for map enthusiasts: 31 public-domain maps from Ptolemy to NASA's Blue Marble, with a deep-zoom viewer, a live modern map explorer, a projection lab, a timeline, a quiz and a personal atlas with notes.",
@@ -161,7 +179,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 9,
+    id: 10,
     title: "ORBITER — Space Shuttle Explorer",
     description:
       "An interactive Space Shuttle enthusiast site: fly a launch simulator with real ascent timings, explore a clickable blueprint of the stack, watch the heat shield glow on reentry, try to land the orbiter, and dive into the fleet, history, missions and a quiz.",
@@ -179,7 +197,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 10,
+    id: 11,
     title: "E-Commerce Web App",
     description:
       "An e-commerce website front-end design with engaging product displays and user-friendly navigation menus.",
@@ -214,7 +232,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 11,
+    id: 12,
     title: "Flame Safety — Second Design",
     description:
       "Another design for Flame Occupational Safety, Health and Environment Consultants, in a modern consulting-firm style with large type, full-screen photos and a green accent.",
@@ -232,7 +250,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 12,
+    id: 13,
     title: "Flame Safety — Animated Design",
     description:
       "An animated design for Flame Occupational Safety, Health and Environment Consultants, with a moving green backdrop and a photo carousel of their work.",
@@ -250,7 +268,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 13,
+    id: 14,
     title: "TripTok",
     description:
       "A travel planning app that helps users discover and plan their trips with ease.",
@@ -287,7 +305,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 14,
+    id: 15,
     title: "Edufold University Website",
     description:
       "A responsive HTML5, CSS3, and JavaScript-based University website with a modern design.",
@@ -324,7 +342,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 15,
+    id: 16,
     title: "Staybnb",
     description:
       "A modern, responsive web application for a fictional Airbnb clone.",
