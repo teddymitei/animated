@@ -15,7 +15,7 @@ const Footer = () => {
           </a>
         ))}
       </div>
-      <p>© 2025 Teddy Mitei. All rights reserved.</p>
+      <p>© 2027 Teddy Mitei. All rights reserved.</p>
     </section>
   );
 };
